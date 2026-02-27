@@ -22,6 +22,11 @@ To ensure long-term sustainability, I translated the technical architecture into
 * **Help Desk Enablement:** Authored and delivered comprehensive technical documentation for both an **outsourced helpdesk team** and internal IT resources.
 * **Escalation Support:** Provided Tier 3 support and training, empowering the front-line teams to manage [Box](https://manuals.konicaminolta.eu/bizhub-C554-C454-C364-C284-C224/EN/index.html) resets and credentialing issues independently.
 
+### 4. Integrated Onboarding & Offboarding (ICL Protocols)
+I engineered the Secure Print system to be a foundational element of the **ICL Onboarding and Offboarding** process:
+* **Automated Onboarding:** By utilizing AD Booleans, new hires were automatically provisioned with secure print capabilities the moment their account was created, eliminating manual setup delays.
+* **Security-First Offboarding:** During employee offboarding, the disabling of the AD account triggered an immediate termination of access to the [ID & Print](https://manuals.konicaminolta.eu/bizhub-C554-C454-C364-C284-C224/EN/contents/id05-0131.html) module. This ensured that no former employee could access or release sensitive [Secure Print](https://manuals.konicaminolta.eu/bizhub-C554-C454-C364-C284-C224/EN/contents/id05-0133.html) documents remaining in the queue, a critical safeguard for ICL’s data integrity.
+
 ## Key Results
 * **Compliance:** Achieved 100% HIPAA compliance for printed PHI across all locations.
 * **Operational Efficiency:** Reduced paper and toner waste by ~20% by eliminating uncollected print jobs.
